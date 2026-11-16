@@ -17,16 +17,16 @@
         ".on_span_start()",
         ".on_span_end()",
         ".__init__()",
+        "analyze()",
         "extract_jsonresume()",
-        "_now()",
-        "extract_resume_text()"
+        "_now()"
       ],
       "calls": [
-        "backend/tests",
-        "scripts/graphify-index.py"
+        "backend/tests"
       ],
       "called_by": [
-        "mcp/agent-service"
+        "mcp/agent-service",
+        "scripts/graphify-index.py"
       ]
     },
     "backend/tests": {
@@ -40,11 +40,11 @@
       ],
       "labels": [
         "__init__.py",
-        "test_schema_conformance.py",
-        "make_analysis()",
-        "test_matched_skill_requires_evidence()",
-        "test_unmatched_skill_forbids_evidence()",
-        "test_job_report_round_trips()"
+        "test_jsonresume.py",
+        "test_valid_document_round_trips()",
+        "test_unknown_fields_rejected_at_every_level()",
+        "test_grounding_guard_accepts_real_contacts()",
+        "test_grounding_guard_rejects_invented_email()"
       ],
       "calls": [],
       "called_by": [
@@ -57,12 +57,12 @@
         "test_app.py"
       ],
       "labels": [
-        "test_app.py",
-        "sse_events()",
-        "stubbed_chat()",
-        "test_chat_stream_ctms_contract()",
-        "test_chat_stream_empty_message_is_error()",
-        "test_chat_stream_exception_becomes_error_event()"
+        "app.py",
+        "build_agent()",
+        "upload_dir()",
+        "_sse()",
+        "_action_label()",
+        "_to_model_history()"
       ],
       "calls": [
         "backend/job_matcher"
@@ -80,10 +80,10 @@
         "main()",
         "Return the module key for a given file path, or None if unrecognised."
       ],
-      "calls": [],
-      "called_by": [
+      "calls": [
         "backend/job_matcher"
-      ]
+      ],
+      "called_by": []
     },
     "mcp/index.js": {
       "entry_files": [
