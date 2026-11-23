@@ -1,9 +1,9 @@
 {
   "version": 1,
   "source_repo": "senthilsweb/agent-job-matcher",
-  "source_sha": "266cb5216e8ad346f3be363b78cb42e9f4cf5b9c",
+  "source_sha": "1a0ead0cf1b2e61710b62bc4ee90011e37bc0954",
   "source_ref": "refs/heads/main",
   "graphify_version": "0.4.23",
-  "generated_at": "2026-11-16T06:20:05Z",
-  "run_url": "https://github.com/senthilsweb/agent-job-matcher/actions/runs/43816012136"
+  "generated_at": "2026-11-23T06:18:38Z",
+  "run_url": "https://github.com/senthilsweb/agent-job-matcher/actions/runs/45123211025"
 }
