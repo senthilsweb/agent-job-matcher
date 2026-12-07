@@ -1,4 +1,4 @@
-# Graph Report - /home/runner/work/agent-job-matcher/agent-job-matcher  (2026-11-30)
+# Graph Report - /home/runner/work/agent-job-matcher/agent-job-matcher  (2026-12-07)
 
 ## Corpus Check
 - 84 files · ~114,948 words
